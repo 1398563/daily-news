@@ -1,4 +1,226 @@
 {
+  "2026-12-09": {
+    "宏观政策风向": [
+      {
+        "title": "刘雨昕问甲亢哥近日行程 深圳之行确认",
+        "time": "2026-12-09 00:00",
+        "source": "中华国内",
+        "summary": "刘雨昕问甲亢哥近日行程 深圳之行确认",
+        "url": "https://news.china.com/socialgd/10000169/20261209/50018865.html"
+      },
+      {
+        "title": "鲁BC3986乘客曾大喊开门但司机没开 客车驾驶员未组织逃生",
+        "time": "2026-12-09 00:00",
+        "source": "中华国内",
+        "summary": "鲁BC3986乘客曾大喊开门但司机没开 客车驾驶员未组织逃生",
+        "url": "https://news.china.com/socialgd/10000169/20261209/50018872.html"
+      },
+      {
+        "title": "外交部谈AI发展与多边主义 推动全球治理框架",
+        "time": "2026-12-09 00:00",
+        "source": "中华国内",
+        "summary": "外交部谈AI发展与多边主义 推动全球治理框架",
+        "url": "https://news.china.com/socialgd/10000169/20261209/50018877.html"
+      },
+      {
+        "title": "美评论员建议把3名凶手送到中国 讽刺美国司法无力",
+        "time": "2026-12-09 00:00",
+        "source": "中华国内",
+        "summary": "美评论员建议把3名凶手送到中国 讽刺美国司法无力",
+        "url": "https://news.china.com/socialgd/10000169/20261209/50018888.html"
+      },
+      {
+        "title": "山姆鱼油从129元涨至229元 成本上涨导致价格调整",
+        "time": "2026-12-09 00:00",
+        "source": "中华国内",
+        "summary": "山姆鱼油从129元涨至229元 成本上涨导致价格调整",
+        "url": "https://news.china.com/socialgd/10000169/20261209/50018896.html"
+      }
+    ],
+    "产业科技趋势": [
+      {
+        "title": "字节调整AI业务：梁汝波亲自带队做大模型，抖音",
+        "time": "2026-12-09 09:41",
+        "source": "网易IT",
+        "summary": "12月9日消息，字节跳动12月8日在内部宣布新一轮组织调整，CEO梁汝波兼任大模型部门（SeedModel）负责人。据TheInformation看到的内部备忘录，吴永辉将留在团队。《新京报》披露的调整方案显示，吴永辉、项亮、时光、朱文...[阅读更多]",
+        "url": "https://www.163.com/tech/article/LDMRPB6900097U7T.html"
+      },
+      {
+        "title": "比亚迪方程豹旗下混动皮卡“鲨鱼”国内上市",
+        "time": "2026-12-03 16:48",
+        "source": "网易IT",
+        "summary": "12月3日消息，比亚迪方程豹鲨鱼于12月2日在国内上市，售价21.68万元。该车为方程豹旗下混动皮卡，基于新能源+越野+皮卡定位，承袭豹系同源DMO超级混动越野平台，同时，DMO平台后续将通过OTA升级迭代至DM...[阅读更多]",
+        "url": "https://www.163.com/tech/article/LD85QEEV00097U7T.html"
+      },
+      {
+        "title": "元点科技发布面向物理AI的操作系统级平台Matrix",
+        "time": "2026-12-02 15:53",
+        "source": "网易IT",
+        "summary": "12月2日消息，元点科技（SCALEFORCE）于12月1日在北京首发面向物理AI的操作系统级平台MatrixOS1.0，并同步启动星火计划。工信部工业文化发展中心AI应用工作组副组长蓝婷到场致辞。据了解，Matrix...[阅读更多]",
+        "url": "https://www.163.com/tech/article/LD5G9IG500097U7T.html"
+      },
+      {
+        "title": "APEC会议期间 中外媒体探访荣耀坪山智能制造工",
+        "time": "2026-11-17 16:59",
+        "source": "网易IT",
+        "summary": "11月17日消息，值荣耀成立六周年及2026年APEC第三十三次领导人非正式会议期间，来自全球60多位媒体记者走进深圳坪山荣耀智能制造产业园，探访荣耀Magic9系列生产线。据介绍，荣耀已成为2026年APEC会议官方赞助商，Robo...[阅读更多]",
+        "url": "https://www.163.com/tech/article/LBV045O600097U7T.html"
+      },
+      {
+        "title": "0.3.20 版 Magnitude 发布：本地提速阿里 Qwen4 模型近 3 倍，RTX 5090 每秒生成 710 个 AI 词元",
+        "time": "2026-12-09 10:00",
+        "source": "IT家人工智能",
+        "summary": "开发者TomGreenwald昨日（12月8日）在X平台发布推文，介绍了0.3.20版本开源本地推理引擎Magnitude，可以在RTX5090等消费级英伟达显卡上，把阿里巴巴开源模型Qwen4-35B-A3B文本生成速度提升近3倍。",
+        "url": "https://www.ithome.com/1/038/982.htm"
+      },
+      {
+        "title": "聚焦 AI 与机器人等领域：我国新增 16 个国家先进制造业集群，上海、深广韶 AI 集群在列",
+        "time": "2026-12-04 18:00",
+        "source": "IT家人工智能",
+        "summary": "工信部公布2026年国家先进制造业集群名单，覆盖人工智能、机器人、智能网联新能源汽车、低空装备等前沿领域，将建立动态调整机制。#国家先进制造业集群#",
+        "url": "https://www.ithome.com/1/037/122.htm"
+      }
+    ],
+    "商业创业机会": [
+      {
+        "title": "亚马逊全球副总裁戴竫斐：AI技术与供应链服务能",
+        "time": "2026-12-08 20:10",
+        "source": "网易互联网",
+        "summary": "亚马逊全球副总裁戴竫斐：AI技术与供应链服务能",
+        "url": "https://www.163.com/dy/article/LDLDBIKB0514D3UH.html"
+      },
+      {
+        "title": "刘雨昕问甲亢哥近日行程 深圳之行确认",
+        "time": "2026-12-09 00:00",
+        "source": "中华国内",
+        "summary": "刘雨昕问甲亢哥近日行程 深圳之行确认",
+        "url": "https://news.china.com/socialgd/10000169/20261209/50018865.html"
+      },
+      {
+        "title": "鲁BC3986乘客曾大喊开门但司机没开 客车驾驶员未组织逃生",
+        "time": "2026-12-09 00:00",
+        "source": "中华国内",
+        "summary": "鲁BC3986乘客曾大喊开门但司机没开 客车驾驶员未组织逃生",
+        "url": "https://news.china.com/socialgd/10000169/20261209/50018872.html"
+      },
+      {
+        "title": "外交部谈AI发展与多边主义 推动全球治理框架",
+        "time": "2026-12-09 00:00",
+        "source": "中华国内",
+        "summary": "外交部谈AI发展与多边主义 推动全球治理框架",
+        "url": "https://news.china.com/socialgd/10000169/20261209/50018877.html"
+      },
+      {
+        "title": "美评论员建议把3名凶手送到中国 讽刺美国司法无力",
+        "time": "2026-12-09 00:00",
+        "source": "中华国内",
+        "summary": "美评论员建议把3名凶手送到中国 讽刺美国司法无力",
+        "url": "https://news.china.com/socialgd/10000169/20261209/50018888.html"
+      },
+      {
+        "title": "山姆鱼油从129元涨至229元 成本上涨导致价格调整",
+        "time": "2026-12-09 00:00",
+        "source": "中华国内",
+        "summary": "山姆鱼油从129元涨至229元 成本上涨导致价格调整",
+        "url": "https://news.china.com/socialgd/10000169/20261209/50018896.html"
+      },
+      {
+        "title": "人民日报整版聚焦2026经济热词 先进制造业引领未来",
+        "time": "2026-12-09 00:00",
+        "source": "中华国内",
+        "summary": "人民日报整版聚焦2026经济热词 先进制造业引领未来",
+        "url": "https://news.china.com/socialgd/10000169/20261209/50018906.html"
+      },
+      {
+        "title": "美联储决议撞上英伟达季报 市场面临双重考验",
+        "time": "2026-12-09 00:00",
+        "source": "中华国内",
+        "summary": "美联储决议撞上英伟达季报 市场面临双重考验",
+        "url": "https://news.china.com/socialgd/10000169/20261209/50018911.html"
+      }
+    ],
+    "投资理财参考": [
+      {
+        "title": "11月份我国CPI同比上涨0.6%",
+        "time": "2026-12-09 11:44",
+        "source": "中国日报财经",
+        "summary": "2026-12-0911:44",
+        "url": "//caijing.chinadaily.com.cn/a/202612/09/WS6b18ced0e4b0e14252fd03da.html"
+      },
+      {
+        "title": "11月全球投资者净买入67亿美元中国股票",
+        "time": "2026-12-09 11:46",
+        "source": "中国日报财经",
+        "summary": "2026-12-0911:46",
+        "url": "//caijing.chinadaily.com.cn/a/202612/09/WS6b18cf3fe4b0e14252fd03dc.html"
+      },
+      {
+        "title": "十年筑基，“中国网谷”何以成谷？",
+        "time": "2026-12-09 11:49",
+        "source": "中国日报财经",
+        "summary": "2026-12-0911:49",
+        "url": "//caijing.chinadaily.com.cn/a/202612/09/WS6b18cfd0e4b0e14252fd03de.html"
+      },
+      {
+        "title": "聚焦加力“四稳”丨双战略协同加力“稳就业”",
+        "time": "2026-12-09 11:51",
+        "source": "中国日报财经",
+        "summary": "2026-12-0911:51",
+        "url": "//caijing.chinadaily.com.cn/a/202612/09/WS6b18d063e4b0e14252fd03e0.html"
+      },
+      {
+        "title": "《人民币存贷款利率管理规定》明年施行 有啥变化",
+        "time": "2026-12-08 09:41",
+        "source": "中国日报财经",
+        "summary": "2026-12-0809:41",
+        "url": "//caijing.chinadaily.com.cn/a/202612/08/WS6b176097e4b0e14252fcfeb9.html"
+      },
+      {
+        "title": "11月末我国外储规模33841亿美元 央行黄金储备“25连增”",
+        "time": "2026-12-08 09:42",
+        "source": "中国日报财经",
+        "summary": "2026-12-0809:42",
+        "url": "//caijing.chinadaily.com.cn/a/202612/08/WS6b17609ee4b0e14252fcfeba.html"
+      }
+    ],
+    "社会民生变化": [
+      {
+        "title": "76人主帅：布朗恢复情况不错 半场实战训练良好",
+        "time": "2026-12-09 00:00",
+        "source": "中华社会",
+        "summary": "76人主帅：布朗恢复情况不错 半场实战训练良好",
+        "url": "https://news.china.com/socialgd/10000169/20261209/50020809.html"
+      },
+      {
+        "title": "谷爱凌为梁杰财捐款11万美元 爱心汇聚助力家属",
+        "time": "2026-12-09 00:00",
+        "source": "中华社会",
+        "summary": "谷爱凌为梁杰财捐款11万美元 爱心汇聚助力家属",
+        "url": "https://news.china.com/socialgd/10000169/20261209/50020812.html"
+      },
+      {
+        "title": "南通警方截获57克涉诈黄金 00后民警智拦截",
+        "time": "2026-12-09 00:00",
+        "source": "中华社会",
+        "summary": "南通警方截获57克涉诈黄金 00后民警智拦截",
+        "url": "https://news.china.com/socialgd/10000169/20261209/50020815.html"
+      },
+      {
+        "title": "苹果App Store崩了 服务中断影响亚太地区",
+        "time": "2026-12-09 00:00",
+        "source": "中华社会",
+        "summary": "苹果App Store崩了 服务中断影响亚太地区",
+        "url": "https://news.china.com/socialgd/10000169/20261209/50020819.html"
+      },
+      {
+        "title": "公交司机指挥乘客在车里蹦迪 齐心协力脱困记",
+        "time": "2026-12-09 00:00",
+        "source": "中华社会",
+        "summary": "公交司机指挥乘客在车里蹦迪 齐心协力脱困记",
+        "url": "https://news.china.com/socialgd/10000169/20261209/50020822.html"
+      }
+    ]
+  },
   "2026-12-08": {
     "宏观政策风向": [
       {
@@ -440,228 +662,6 @@
         "source": "中华社会",
         "summary": "美枪击案凶手被枪决 14名射手齐射 正义之举伸张",
         "url": "https://news.china.com/socialgd/10000169/20261206/50008654.html"
-      }
-    ]
-  },
-  "2026-12-06": {
-    "宏观政策风向": [
-      {
-        "title": "特斯拉EAP车主能升级FSD吗 辅助驾驶功能更新引发热议",
-        "time": "2026-12-06 00:00",
-        "source": "中华国内",
-        "summary": "特斯拉EAP车主能升级FSD吗 辅助驾驶功能更新引发热议",
-        "url": "https://news.china.com/socialgd/10000169/20261206/50007955.html"
-      },
-      {
-        "title": "记者近距离实拍机器狼“狼窝” 无人作战系统亮相航展",
-        "time": "2026-12-06 00:00",
-        "source": "中华国内",
-        "summary": "记者近距离实拍机器狼“狼窝” 无人作战系统亮相航展",
-        "url": "https://news.china.com/socialgd/10000169/20261206/50007659.html"
-      },
-      {
-        "title": "张雪深夜来新工厂声音哽咽：有家了 梦想启航之地",
-        "time": "2026-12-06 00:00",
-        "source": "中华国内",
-        "summary": "张雪深夜来新工厂声音哽咽：有家了 梦想启航之地",
-        "url": "https://news.china.com/socialgd/10000169/20261206/50007663.html"
-      },
-      {
-        "title": "爱奇艺年度剧王《逐玉》 双平台热度破万角逐剧王",
-        "time": "2026-12-06 00:00",
-        "source": "中华国内",
-        "summary": "爱奇艺年度剧王《逐玉》 双平台热度破万角逐剧王",
-        "url": "https://news.china.com/socialgd/10000169/20261206/50007667.html"
-      },
-      {
-        "title": "马斯克回应“冯骥之问” 描绘全民高收入未来",
-        "time": "2026-12-06 00:00",
-        "source": "中华国内",
-        "summary": "马斯克回应“冯骥之问” 描绘全民高收入未来",
-        "url": "https://news.china.com/socialgd/10000169/20261206/50007671.html"
-      }
-    ],
-    "产业科技趋势": [
-      {
-        "title": "字节跳动旗下头显PICO Space Pro正式发布",
-        "time": "2026-12-02 17:05",
-        "source": "网易科技",
-        "summary": "字节跳动旗下头显PICO Space Pro正式发布",
-        "url": "https://www.163.com/dy/article/LD5KCJCI05198CJN.html"
-      },
-      {
-        "title": "字节跳动旗下头显PICO Space Pro正式发布，定价",
-        "time": "2026-12-02 16:14",
-        "source": "网易科技",
-        "summary": "字节跳动旗下头显PICO Space Pro正式发布，定价",
-        "url": "https://www.163.com/dy/article/LD5HERMU0550WHYR.html"
-      },
-      {
-        "title": "比亚迪方程豹旗下混动皮卡“鲨鱼”国内上市",
-        "time": "2026-12-03 16:48",
-        "source": "网易IT",
-        "summary": "12月3日消息，比亚迪方程豹鲨鱼于12月2日在国内上市，售价21.68万元。该车为方程豹旗下混动皮卡，基于新能源+越野+皮卡定位，承袭豹系同源DMO超级混动越野平台，同时，DMO平台后续将通过OTA升级迭代至DM...[阅读更多]",
-        "url": "https://www.163.com/tech/article/LD85QEEV00097U7T.html"
-      },
-      {
-        "title": "元点科技发布面向物理AI的操作系统级平台Matrix",
-        "time": "2026-12-02 15:53",
-        "source": "网易IT",
-        "summary": "12月2日消息，元点科技（SCALEFORCE）于12月1日在北京首发面向物理AI的操作系统级平台MatrixOS1.0，并同步启动星火计划。工信部工业文化发展中心AI应用工作组副组长蓝婷到场致辞。据了解，Matrix...[阅读更多]",
-        "url": "https://www.163.com/tech/article/LD5G9IG500097U7T.html"
-      },
-      {
-        "title": "APEC会议期间 中外媒体探访荣耀坪山智能制造工",
-        "time": "2026-11-17 16:59",
-        "source": "网易IT",
-        "summary": "11月17日消息，值荣耀成立六周年及2026年APEC第三十三次领导人非正式会议期间，来自全球60多位媒体记者走进深圳坪山荣耀智能制造产业园，探访荣耀Magic9系列生产线。据介绍，荣耀已成为2026年APEC会议官方赞助商，Robo...[阅读更多]",
-        "url": "https://www.163.com/tech/article/LBV045O600097U7T.html"
-      },
-      {
-        "title": "聚焦 AI 与机器人等领域：我国新增 16 个国家先进制造业集群，上海、深广韶 AI 集群在列",
-        "time": "2026-12-04 18:00",
-        "source": "IT家人工智能",
-        "summary": "工信部公布2026年国家先进制造业集群名单，覆盖人工智能、机器人、智能网联新能源汽车、低空装备等前沿领域，将建立动态调整机制。#国家先进制造业集群#",
-        "url": "https://www.ithome.com/1/037/122.htm"
-      }
-    ],
-    "商业创业机会": [
-      {
-        "title": "跨年迎新消费季开场，AI新场景与冬日市集共燃跨",
-        "time": "2026-12-05 10:06",
-        "source": "网易互联网",
-        "summary": "跨年迎新消费季开场，AI新场景与冬日市集共燃跨",
-        "url": "https://www.163.com/dy/article/LDCJJUCV05506BEH.html"
-      },
-      {
-        "title": "特斯拉EAP车主能升级FSD吗 辅助驾驶功能更新引发热议",
-        "time": "2026-12-06 00:00",
-        "source": "中华国内",
-        "summary": "特斯拉EAP车主能升级FSD吗 辅助驾驶功能更新引发热议",
-        "url": "https://news.china.com/socialgd/10000169/20261206/50007955.html"
-      },
-      {
-        "title": "记者近距离实拍机器狼“狼窝” 无人作战系统亮相航展",
-        "time": "2026-12-06 00:00",
-        "source": "中华国内",
-        "summary": "记者近距离实拍机器狼“狼窝” 无人作战系统亮相航展",
-        "url": "https://news.china.com/socialgd/10000169/20261206/50007659.html"
-      },
-      {
-        "title": "张雪深夜来新工厂声音哽咽：有家了 梦想启航之地",
-        "time": "2026-12-06 00:00",
-        "source": "中华国内",
-        "summary": "张雪深夜来新工厂声音哽咽：有家了 梦想启航之地",
-        "url": "https://news.china.com/socialgd/10000169/20261206/50007663.html"
-      },
-      {
-        "title": "爱奇艺年度剧王《逐玉》 双平台热度破万角逐剧王",
-        "time": "2026-12-06 00:00",
-        "source": "中华国内",
-        "summary": "爱奇艺年度剧王《逐玉》 双平台热度破万角逐剧王",
-        "url": "https://news.china.com/socialgd/10000169/20261206/50007667.html"
-      },
-      {
-        "title": "马斯克回应“冯骥之问” 描绘全民高收入未来",
-        "time": "2026-12-06 00:00",
-        "source": "中华国内",
-        "summary": "马斯克回应“冯骥之问” 描绘全民高收入未来",
-        "url": "https://news.china.com/socialgd/10000169/20261206/50007671.html"
-      },
-      {
-        "title": "沈海高速涉事货车属深圳物流公司 事故致26死10伤",
-        "time": "2026-12-06 00:00",
-        "source": "中华国内",
-        "summary": "沈海高速涉事货车属深圳物流公司 事故致26死10伤",
-        "url": "https://news.china.com/socialgd/10000169/20261206/50007686.html"
-      },
-      {
-        "title": "中国驻沙特使馆发提醒：非必要不外出 地区紧张局势升温",
-        "time": "2026-12-06 00:00",
-        "source": "中华国内",
-        "summary": "中国驻沙特使馆发提醒：非必要不外出 地区紧张局势升温",
-        "url": "https://news.china.com/socialgd/10000169/20261206/50007690.html"
-      }
-    ],
-    "投资理财参考": [
-      {
-        "title": "年内基金发行观察：规模破万亿元 数量创近年新高",
-        "time": "2026-12-04 09:46",
-        "source": "中国日报财经",
-        "summary": "2026-12-0409:46",
-        "url": "//caijing.chinadaily.com.cn/a/202612/04/WS6b121bbce4b0e14252fcf413.html"
-      },
-      {
-        "title": "国家发展改革委向民营企业公开推介46个投资项目",
-        "time": "2026-12-04 09:46",
-        "source": "中国日报财经",
-        "summary": "2026-12-0409:46",
-        "url": "//caijing.chinadaily.com.cn/a/202612/04/WS6b121bc0e4b0e14252fcf414.html"
-      },
-      {
-        "title": "美股即将通宵！更快价格发现，还是更快风险传导？",
-        "time": "2026-12-04 09:49",
-        "source": "中国日报财经",
-        "summary": "2026-12-0409:49",
-        "url": "//caijing.chinadaily.com.cn/a/202612/04/WS6b121c6ee4b0e14252fcf41c.html"
-      },
-      {
-        "title": "荷兰首相批评美国拟进一步限制阿斯麦对华出口",
-        "time": "2026-12-04 09:50",
-        "source": "中国日报财经",
-        "summary": "2026-12-0409:50",
-        "url": "//caijing.chinadaily.com.cn/a/202612/04/WS6b121c8ae4b0e14252fcf41e.html"
-      },
-      {
-        "title": "C财经 | 这届电影院，正靠“不放电影”回血",
-        "time": "2026-12-03 10:42",
-        "source": "中国日报财经",
-        "summary": "一张电影票，以前只能看一部电影，现在还能体验一段本来不属于电影的时间。2026-12-0310:42",
-        "url": "//caijing.chinadaily.com.cn/a/202612/03/WS6b10d72ce4b0e14252fcf0de.html"
-      },
-      {
-        "title": "中央企业创新联合体增至32个 涉机器人等领域",
-        "time": "2026-12-03 10:07",
-        "source": "中国日报财经",
-        "summary": "2026-12-0310:07",
-        "url": "//caijing.chinadaily.com.cn/a/202612/03/WS6b10d02de4b0e14252fcf06c.html"
-      }
-    ],
-    "社会民生变化": [
-      {
-        "title": "从广州“城央绿心”看人与自然和谐共生",
-        "time": "2026-12-06 00:00",
-        "source": "中华社会",
-        "summary": "从广州“城央绿心”看人与自然和谐共生",
-        "url": "https://news.china.com/social/1007/20261206/50007470.html"
-      },
-      {
-        "title": "在厦门 读懂“融入日常 开放共享”的中国非遗",
-        "time": "2026-12-06 00:00",
-        "source": "中华社会",
-        "summary": "在厦门 读懂“融入日常 开放共享”的中国非遗",
-        "url": "https://news.china.com/social/1007/20261206/50007509.html"
-      },
-      {
-        "title": "北方多地积极应对雨雪降温天气",
-        "time": "2026-12-06 00:00",
-        "source": "中华社会",
-        "summary": "北方多地积极应对雨雪降温天气",
-        "url": "https://news.china.com/social/1007/20261206/50007521.html"
-      },
-      {
-        "title": "各地开展志愿服务活动 弘扬志愿精神",
-        "time": "2026-12-06 00:00",
-        "source": "中华社会",
-        "summary": "各地开展志愿服务活动 弘扬志愿精神",
-        "url": "https://news.china.com/social/1007/20261206/50007531.html"
-      },
-      {
-        "title": "夯实粮食丰产基础 高标准农田加紧建设",
-        "time": "2026-12-06 00:00",
-        "source": "中华社会",
-        "summary": "夯实粮食丰产基础 高标准农田加紧建设",
-        "url": "https://news.china.com/social/1007/20261206/50007541.html"
       }
     ]
   }
