@@ -1,4 +1,226 @@
 {
+  "2027-01-01": {
+    "宏观政策风向": [
+      {
+        "title": "历史注定给予2027年浓墨重彩的书写 重要时刻与蓝图交汇",
+        "time": "2027-01-01 00:00",
+        "source": "中华国内",
+        "summary": "历史注定给予2027年浓墨重彩的书写 重要时刻与蓝图交汇",
+        "url": "https://news.china.com/socialgd/10000169/20270101/50109987.html"
+      },
+      {
+        "title": "西昭高速通车 大凉山腹地再添川滇大通道",
+        "time": "2027-01-01 00:00",
+        "source": "中华国内",
+        "summary": "西昭高速通车 大凉山腹地再添川滇大通道",
+        "url": "https://news.china.com/domestic/945/20270101/50109826.html"
+      },
+      {
+        "title": "逐梦冰雪盛会 共赴青春之约（大冬会来了）",
+        "time": "2027-01-01 00:00",
+        "source": "中华国内",
+        "summary": "逐梦冰雪盛会 共赴青春之约（大冬会来了）",
+        "url": "https://news.china.com/domestic/945/20270101/50109846.html"
+      },
+      {
+        "title": "万达上诉被驳回 需支付19.25亿",
+        "time": "2026-12-31 00:00",
+        "source": "中华国内",
+        "summary": "万达上诉被驳回 需支付19.25亿",
+        "url": "https://news.china.com/socialgd/10000169/20261231/50109207.html"
+      },
+      {
+        "title": "女子误触私拉裸线致轻伤二级 果园旁小路存隐患",
+        "time": "2026-12-31 00:00",
+        "source": "中华国内",
+        "summary": "女子误触私拉裸线致轻伤二级 果园旁小路存隐患",
+        "url": "https://news.china.com/socialgd/10000169/20261231/50107349.html"
+      }
+    ],
+    "产业科技趋势": [
+      {
+        "title": "15999元，字节跳动PICO Space Pro头显16+256GB",
+        "time": "2026-12-28 16:14",
+        "source": "网易科技",
+        "summary": "15999元，字节跳动PICO Space Pro头显16+256GB",
+        "url": "https://www.163.com/dy/article/LF8FQ43R0511B8LM.html"
+      },
+      {
+        "title": "离大谱！谷歌旗舰大模型代码被偷",
+        "time": "2026-12-30 07:54",
+        "source": "网易IT",
+        "summary": "出品|网易智能作者|辰辰编辑|王凤枝谷歌证实，圣诞节期间，黑客窃取了旗下两款Gemini大模型的代码，其中一款是上个月刚向付费用户开放的旗舰模型Gemini4Carbon。《纽约时报》指出，这是大型AI开发商首次公开确认，自...[阅读更多]",
+        "url": "https://www.163.com/tech/article/LFCO014L00097U7T.html"
+      },
+      {
+        "title": "最狂飙的一年，最“算账”的一年：2026大模型与",
+        "time": "2026-12-29 17:25",
+        "source": "网易IT",
+        "summary": "出品｜网易科技《请回答2027》作者｜汉雨棣编辑｜丁广胜【编者按】去年的这个时候，我们还在教AI写一首像样的诗；今年，它已经在替你回邮件、改报表、接客服电话了。2026年，AI比想象中更近：是新闻里的万亿参数和十万卡集群，是24小时不眠不休...[阅读更多]",
+        "url": "https://www.163.com/tech/article/LFB698AP00097U7T.html"
+      },
+      {
+        "title": "在谷歌干了近17年，加盟字节不到两年，吴永辉被",
+        "time": "2026-12-25 08:44",
+        "source": "网易IT",
+        "summary": "出品丨网易智能作者丨小小编辑丨王凤枝在谷歌工作了近17年的吴永辉，加盟字节跳动不到两年，就传出了离职消息。美国当地时间12月24日，科技媒体《TheInformation》援引三名知情人士的消息称，字节跳动大模型团队Seed原负责人吴永辉...[阅读更多]",
+        "url": "https://www.163.com/tech/article/LEVUSS4A00097U7T.html"
+      },
+      {
+        "title": "8192 张昇腾芯片练出 285B AI 大模型：中国电信开源 Xing4.1-Flash，智能指数超 DeepSeek-V4.1-Flash-1017",
+        "time": "2026-12-31 13:00",
+        "source": "IT家人工智能",
+        "summary": "中国电信人工智能科技（北京）有限公司星辰AGI实验室昨日（12月30日）开源星辰语义大模型Xing4.1-Flash，在国产算力与框架上训练，主打智能体与编程场景。",
+        "url": "https://www.ithome.com/1/050/221.htm"
+      },
+      {
+        "title": "阿里千问发布 Qwen-Image-3.5 模型：生图编辑一体化，百轮操作稳如初",
+        "time": "2026-12-30 17:00",
+        "source": "IT家人工智能",
+        "summary": "新模型支持文生图、图生图和多轮连续编辑，一次最多输入10张参考图，还能直出带透明通道的RGBA图像，原生渲染数十种语言。#Qwen-Image-3.5##千问大模型#",
+        "url": "https://www.ithome.com/1/049/815.htm"
+      }
+    ],
+    "商业创业机会": [
+      {
+        "title": "「新消费观察」沃尔玛的双线试验：新一代门店与",
+        "time": "2026-12-31 19:02",
+        "source": "网易互联网",
+        "summary": "「新消费观察」沃尔玛的双线试验：新一代门店与",
+        "url": "https://www.163.com/dy/article/LFGGJJ970512D03F.html"
+      },
+      {
+        "title": "历史注定给予2027年浓墨重彩的书写 重要时刻与蓝图交汇",
+        "time": "2027-01-01 00:00",
+        "source": "中华国内",
+        "summary": "历史注定给予2027年浓墨重彩的书写 重要时刻与蓝图交汇",
+        "url": "https://news.china.com/socialgd/10000169/20270101/50109987.html"
+      },
+      {
+        "title": "西昭高速通车 大凉山腹地再添川滇大通道",
+        "time": "2027-01-01 00:00",
+        "source": "中华国内",
+        "summary": "西昭高速通车 大凉山腹地再添川滇大通道",
+        "url": "https://news.china.com/domestic/945/20270101/50109826.html"
+      },
+      {
+        "title": "逐梦冰雪盛会 共赴青春之约（大冬会来了）",
+        "time": "2027-01-01 00:00",
+        "source": "中华国内",
+        "summary": "逐梦冰雪盛会 共赴青春之约（大冬会来了）",
+        "url": "https://news.china.com/domestic/945/20270101/50109846.html"
+      },
+      {
+        "title": "万达上诉被驳回 需支付19.25亿",
+        "time": "2026-12-31 00:00",
+        "source": "中华国内",
+        "summary": "万达上诉被驳回 需支付19.25亿",
+        "url": "https://news.china.com/socialgd/10000169/20261231/50109207.html"
+      },
+      {
+        "title": "女子误触私拉裸线致轻伤二级 果园旁小路存隐患",
+        "time": "2026-12-31 00:00",
+        "source": "中华国内",
+        "summary": "女子误触私拉裸线致轻伤二级 果园旁小路存隐患",
+        "url": "https://news.china.com/socialgd/10000169/20261231/50107349.html"
+      },
+      {
+        "title": "小词元里看懂经济新意 新动能生长变化显",
+        "time": "2026-12-31 00:00",
+        "source": "中华国内",
+        "summary": "小词元里看懂经济新意 新动能生长变化显",
+        "url": "https://news.china.com/socialgd/10000169/20261231/50105491.html"
+      },
+      {
+        "title": "博主称AI算出马航MH370位置 旧数据拼凑假发现",
+        "time": "2026-12-31 00:00",
+        "source": "中华国内",
+        "summary": "博主称AI算出马航MH370位置 旧数据拼凑假发现",
+        "url": "https://news.china.com/socialgd/10000169/20261231/50105495.html"
+      }
+    ],
+    "投资理财参考": [
+      {
+        "title": "12月中国制造业采购经理指数为49.5% 继续小幅上升",
+        "time": "2026-12-31 13:59",
+        "source": "中国日报财经",
+        "summary": "2026-12-3113:59",
+        "url": "//caijing.chinadaily.com.cn/a/202612/31/WS6b35efbde4b0e14252fd45b6.html"
+      },
+      {
+        "title": "商务部公告2026年第74号 公布调整对加拿大反歧视措施",
+        "time": "2026-12-31 14:01",
+        "source": "中国日报财经",
+        "summary": "2026-12-3114:01",
+        "url": "//caijing.chinadaily.com.cn/a/202612/31/WS6b35efc0e4b0e14252fd45b7.html"
+      },
+      {
+        "title": "2027年人社部门将落细落实就业优先政策",
+        "time": "2026-12-31 14:03",
+        "source": "中国日报财经",
+        "summary": "2026-12-3114:03",
+        "url": "//caijing.chinadaily.com.cn/a/202612/31/WS6b35f045e4b0e14252fd45bc.html"
+      },
+      {
+        "title": "四部门保障元旦春节期间“菜篮子”产品稳产保供",
+        "time": "2026-12-31 14:04",
+        "source": "中国日报财经",
+        "summary": "2026-12-3114:04",
+        "url": "//caijing.chinadaily.com.cn/a/202612/31/WS6b35f07fe4b0e14252fd45bd.html"
+      },
+      {
+        "title": "2027年1月起，这些新规将影响你我生活！",
+        "time": "2026-12-30 10:58",
+        "source": "中国日报财经",
+        "summary": "2026-12-3010:58",
+        "url": "//caijing.chinadaily.com.cn/a/202612/30/WS6b347467e4b0e14252fd4085.html"
+      },
+      {
+        "title": "创业板做市商制度落地 壮大稳市力量",
+        "time": "2026-12-30 11:02",
+        "source": "中国日报财经",
+        "summary": "2026-12-3011:02",
+        "url": "//caijing.chinadaily.com.cn/a/202612/30/WS6b34745fe4b0e14252fd4084.html"
+      }
+    ],
+    "社会民生变化": [
+      {
+        "title": "美国袭击古巴会引发蝴蝶效应吗 大国博弈下的国际秩序挑战",
+        "time": "2026-12-31 00:00",
+        "source": "中华社会",
+        "summary": "美国袭击古巴会引发蝴蝶效应吗 大国博弈下的国际秩序挑战",
+        "url": "https://news.china.com/socialgd/10000169/20261231/50109367.html"
+      },
+      {
+        "title": "华为何刚分享华为手机出境攻略 天际通让出行更省心",
+        "time": "2026-12-31 00:00",
+        "source": "中华社会",
+        "summary": "华为何刚分享华为手机出境攻略 天际通让出行更省心",
+        "url": "https://news.china.com/socialgd/10000169/20261231/50109370.html"
+      },
+      {
+        "title": "金晨午餐肉风波后首舞台 姐妹情深人设翻车",
+        "time": "2026-12-31 00:00",
+        "source": "中华社会",
+        "summary": "金晨午餐肉风波后首舞台 姐妹情深人设翻车",
+        "url": "https://news.china.com/socialgd/10000169/20261231/50109375.html"
+      },
+      {
+        "title": "四川一奶奶喜迎126岁生日 跨越世纪的长寿奇迹",
+        "time": "2026-12-31 00:00",
+        "source": "中华社会",
+        "summary": "四川一奶奶喜迎126岁生日 跨越世纪的长寿奇迹",
+        "url": "https://news.china.com/socialgd/10000169/20261231/50109378.html"
+      },
+      {
+        "title": "手机降价潮来了 大存储版本降幅更大",
+        "time": "2026-12-31 00:00",
+        "source": "中华社会",
+        "summary": "手机降价潮来了 大存储版本降幅更大",
+        "url": "https://news.china.com/socialgd/10000169/20261231/50109381.html"
+      }
+    ]
+  },
   "2026-12-31": {
     "宏观政策风向": [
       {
@@ -440,228 +662,6 @@
         "source": "中华社会",
         "summary": "卖家称有30岁年轻人被电蚯蚓机电死 非法改装风险巨大",
         "url": "https://news.china.com/socialgd/10000169/20261230/50101087.html"
-      }
-    ]
-  },
-  "2026-12-29": {
-    "宏观政策风向": [
-      {
-        "title": "每周半天，上堂校外实践课",
-        "time": "2026-12-29 00:00",
-        "source": "中华国内",
-        "summary": "每周半天，上堂校外实践课",
-        "url": "https://news.china.com/domestic/945/20261229/50096395.html"
-      },
-      {
-        "title": "多极秩序在各方互动中加快塑造",
-        "time": "2026-12-29 00:00",
-        "source": "中华国内",
-        "summary": "多极秩序在各方互动中加快塑造",
-        "url": "https://news.china.com/domestic/945/20261229/50096411.html"
-      },
-      {
-        "title": "2025年国内生产总值最终核实为1400573亿元",
-        "time": "2026-12-29 00:00",
-        "source": "中华国内",
-        "summary": "2025年国内生产总值最终核实为1400573亿元",
-        "url": "https://news.china.com/domestic/945/20261229/50096493.html"
-      },
-      {
-        "title": "韩国航班顶着强风极限降落大连机场 惊险一幕引热议",
-        "time": "2026-12-28 00:00",
-        "source": "中华国内",
-        "summary": "韩国航班顶着强风极限降落大连机场 惊险一幕引热议",
-        "url": "https://news.china.com/socialgd/10000169/20261228/50096142.html"
-      },
-      {
-        "title": "国民党团公布民调 选情紧绷揭晓最新态势",
-        "time": "2026-12-28 00:00",
-        "source": "中华国内",
-        "summary": "国民党团公布民调 选情紧绷揭晓最新态势",
-        "url": "https://news.china.com/socialgd/10000169/20261228/50096145.html"
-      }
-    ],
-    "产业科技趋势": [
-      {
-        "title": "15999元，字节跳动PICO Space Pro头显16+256GB",
-        "time": "2026-12-28 16:14",
-        "source": "网易科技",
-        "summary": "15999元，字节跳动PICO Space Pro头显16+256GB",
-        "url": "https://www.163.com/dy/article/LF8FQ43R0511B8LM.html"
-      },
-      {
-        "title": "在谷歌干了近17年，加盟字节不到两年，吴永辉被",
-        "time": "2026-12-25 08:44",
-        "source": "网易IT",
-        "summary": "出品丨网易智能作者丨小小编辑丨王凤枝在谷歌工作了近17年的吴永辉，加盟字节跳动不到两年，就传出了离职消息。美国当地时间12月24日，科技媒体《TheInformation》援引三名知情人士的消息称，字节跳动大模型团队Seed原负责人吴永辉...[阅读更多]",
-        "url": "https://www.163.com/tech/article/LEVUSS4A00097U7T.html"
-      },
-      {
-        "title": "欧盟拒绝在前沿 AI 竞赛中向中美认输，应用、模型双线发力",
-        "time": "2026-12-27 20:00",
-        "source": "IT家人工智能",
-        "summary": "欧盟委员会推动自主开源前沿AI模型研发，由意大利Domyn牵头组建Europa联盟，计划支持24种官方语言，并已用欧洲超算启动训练。支持者看好欧洲语言与工业优势，质疑者则担忧资金、算力和入局时机。#欧盟自研AI大模型#",
-        "url": "https://www.ithome.com/1/048/220.htm"
-      },
-      {
-        "title": "蚂蚁百灵开源 Ling-3.3-flash：幻觉率下降 40%，升级 AI 开发 / 设计 / 办公能力",
-        "time": "2026-12-26 16:00",
-        "source": "IT家人工智能",
-        "summary": "“百灵大模型”公众号今天（12月26日）发布博文，宣布正式发布并开源Ling-3.3-flash多模态语言模型，原生支持100万词元（Token）上下文，主要面向复杂智能体任务。",
-        "url": "https://www.ithome.com/1/047/889.htm"
-      },
-      {
-        "title": "南水北调中线公司申请基于VR远程操作的机器人平",
-        "time": "2026-12-29 11:32",
-        "source": "网易科技",
-        "summary": "南水北调中线公司申请基于VR远程操作的机器人平",
-        "url": "https://www.163.com/dy/article/LFAI2A3J0519QIKK.html"
-      },
-      {
-        "title": "美国多州起诉OpenAI、Anthropic、Meta，指控AI",
-        "time": "2026-12-29 08:20",
-        "source": "网易科技",
-        "summary": "美国多州起诉OpenAI、Anthropic、Meta，指控AI",
-        "url": "https://www.163.com/dy/article/LFA72B6M0550WHYR.html"
-      }
-    ],
-    "商业创业机会": [
-      {
-        "title": "每周半天，上堂校外实践课",
-        "time": "2026-12-29 00:00",
-        "source": "中华国内",
-        "summary": "每周半天，上堂校外实践课",
-        "url": "https://news.china.com/domestic/945/20261229/50096395.html"
-      },
-      {
-        "title": "多极秩序在各方互动中加快塑造",
-        "time": "2026-12-29 00:00",
-        "source": "中华国内",
-        "summary": "多极秩序在各方互动中加快塑造",
-        "url": "https://news.china.com/domestic/945/20261229/50096411.html"
-      },
-      {
-        "title": "2025年国内生产总值最终核实为1400573亿元",
-        "time": "2026-12-29 00:00",
-        "source": "中华国内",
-        "summary": "2025年国内生产总值最终核实为1400573亿元",
-        "url": "https://news.china.com/domestic/945/20261229/50096493.html"
-      },
-      {
-        "title": "韩国航班顶着强风极限降落大连机场 惊险一幕引热议",
-        "time": "2026-12-28 00:00",
-        "source": "中华国内",
-        "summary": "韩国航班顶着强风极限降落大连机场 惊险一幕引热议",
-        "url": "https://news.china.com/socialgd/10000169/20261228/50096142.html"
-      },
-      {
-        "title": "国民党团公布民调 选情紧绷揭晓最新态势",
-        "time": "2026-12-28 00:00",
-        "source": "中华国内",
-        "summary": "国民党团公布民调 选情紧绷揭晓最新态势",
-        "url": "https://news.china.com/socialgd/10000169/20261228/50096145.html"
-      },
-      {
-        "title": "杨德龙：政策利好频出提振市场信心 稳市机制持续加码",
-        "time": "2026-12-28 00:00",
-        "source": "中华国内",
-        "summary": "杨德龙：政策利好频出提振市场信心 稳市机制持续加码",
-        "url": "https://news.china.com/socialgd/10000169/20261228/50096148.html"
-      },
-      {
-        "title": "郭涛陪妻女打卡哈尔滨冰雪大世界 体验《冰雪奇缘》主题区",
-        "time": "2026-12-28 00:00",
-        "source": "中华国内",
-        "summary": "郭涛陪妻女打卡哈尔滨冰雪大世界 体验《冰雪奇缘》主题区",
-        "url": "https://news.china.com/socialgd/10000169/20261228/50096151.html"
-      },
-      {
-        "title": "男子打晕妻子抛崖致死一审获死刑 家暴悲剧终审判决",
-        "time": "2026-12-28 00:00",
-        "source": "中华国内",
-        "summary": "男子打晕妻子抛崖致死一审获死刑 家暴悲剧终审判决",
-        "url": "https://news.china.com/socialgd/10000169/20261228/50096154.html"
-      }
-    ],
-    "投资理财参考": [
-      {
-        "title": "明年1月1日起部分商品关税将调整 会给我们带来哪些实惠和便利？",
-        "time": "2026-12-29 09:05",
-        "source": "中国日报财经",
-        "summary": "2026-12-2909:05",
-        "url": "//caijing.chinadaily.com.cn/a/202612/29/WS6b3307f0e4b0e14252fd3c43.html"
-      },
-      {
-        "title": "内地首次金融业被AI黑客攻击！银行紧急通知拔U盾",
-        "time": "2026-12-29 09:06",
-        "source": "中国日报财经",
-        "summary": "2026-12-2909:06",
-        "url": "//caijing.chinadaily.com.cn/a/202612/29/WS6b3307f5e4b0e14252fd3c44.html"
-      },
-      {
-        "title": "芯片法案背后藏着哪些博弈",
-        "time": "2026-12-29 09:07",
-        "source": "中国日报财经",
-        "summary": "2026-12-2909:07",
-        "url": "//caijing.chinadaily.com.cn/a/202612/29/WS6b3307f8e4b0e14252fd3c45.html"
-      },
-      {
-        "title": "“过山车”行情放缓 机构看多2027年金价走势",
-        "time": "2026-12-29 09:09",
-        "source": "中国日报财经",
-        "summary": "2026-12-2909:09",
-        "url": "//caijing.chinadaily.com.cn/a/202612/29/WS6b330840e4b0e14252fd3c49.html"
-      },
-      {
-        "title": "京沪高铁一站直达、车次编码改革 28日起铁路出行有变化",
-        "time": "2026-12-28 10:05",
-        "source": "中国日报财经",
-        "summary": "2026-12-2810:05",
-        "url": "//caijing.chinadaily.com.cn/a/202612/28/WS6b31c3fee4b0e14252fd37d5.html"
-      },
-      {
-        "title": "全球老龄化加剧 多国改革养老金制度",
-        "time": "2026-12-28 10:11",
-        "source": "中国日报财经",
-        "summary": "2026-12-2810:11",
-        "url": "//caijing.chinadaily.com.cn/a/202612/28/WS6b31c575e4b0e14252fd37de.html"
-      }
-    ],
-    "社会民生变化": [
-      {
-        "title": "贾国龙新品牌天边羊多首店停业 经营仅四月",
-        "time": "2026-12-29 00:00",
-        "source": "中华社会",
-        "summary": "贾国龙新品牌天边羊多首店停业 经营仅四月",
-        "url": "https://news.china.com/socialgd/10000169/20261229/50098350.html"
-      },
-      {
-        "title": "普京向芬兰总统致歉 保证类似事件不再发生",
-        "time": "2026-12-29 00:00",
-        "source": "中华社会",
-        "summary": "普京向芬兰总统致歉 保证类似事件不再发生",
-        "url": "https://news.china.com/socialgd/10000169/20261229/50098008.html"
-      },
-      {
-        "title": "AI正在引爆网络安全需求 攻击事件激增16倍",
-        "time": "2026-12-29 00:00",
-        "source": "中华社会",
-        "summary": "AI正在引爆网络安全需求 攻击事件激增16倍",
-        "url": "https://news.china.com/socialgd/10000169/20261229/50098016.html"
-      },
-      {
-        "title": "Anthropic为何一再突破伦理底线 科技圈集体抵制背后的真相",
-        "time": "2026-12-29 00:00",
-        "source": "中华社会",
-        "summary": "Anthropic为何一再突破伦理底线 科技圈集体抵制背后的真相",
-        "url": "https://news.china.com/socialgd/10000169/20261229/50098020.html"
-      },
-      {
-        "title": "王毅表示我们反对美国打击古巴 支持古巴捍卫主权尊严",
-        "time": "2026-12-29 00:00",
-        "source": "中华社会",
-        "summary": "王毅表示我们反对美国打击古巴 支持古巴捍卫主权尊严",
-        "url": "https://news.china.com/socialgd/10000169/20261229/50098024.html"
       }
     ]
   }
